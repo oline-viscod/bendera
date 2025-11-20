@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aliceblue;
+
+}
+.flag{
+    width: 450ppx;
+    max-width: 180px;
+    background-color:white ;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 8px;
+    border-radius: 8px;
+}
+.flag.top{
+    height: :160px;
+    background_color:white;
+}
+.flag.bottom{
+    background-color: red;
+
+}
+.bottom div{
+height: 20px;
+}
+.bottom div:not(:last-child){
+    margin-top: ;
+    background-color: aliceblue;
+}
+.top{
+    display: flex;
+}
+.top-right{
+    height: 140px;
+    flex 1;
+    background-color: blue;
+    padding: 5px;
+}
+.top-left {
+    flex:2;
+    background-color: palevioletred;
+}
+.top-left div{
+    margin-top: 20px ;
+    height: 20px;
+    width: 100px;
+    background-color: blanchedalmond;
+}
